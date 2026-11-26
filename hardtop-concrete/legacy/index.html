@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hard Top Concrete — licensed concrete contractor specializing in infrastructure utility work, data center build-outs, equipment pads, and general concrete services. Available anywhere in the United States.">
+  <title>Hard Top Concrete</title>
+
+  <!--
+    THINGS TO UPDATE BEFORE GOING LIVE
+    ====================================
+    1. Phone number  → search "(555) 000-0000" and replace everywhere
+    2. Email         → search "concretepourestimate@gmail.com" and replace
+    3. Location      → search "Atlanta, Georgia" and replace
+    4. Founded year  → search "2015" in about.html, update if needed
+    5. Logo image    → add your actual logo image file and update the <img> in the nav
+    6. Contact form  → add action="https://..." to the <form> tag (Formspree, Netlify, etc.)
+  -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ══ HEADER / NAV ══════════════════════════════════════════ -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="services.html">Services</a>
+        <a href="photos.html">Photos</a>
+        <a href="labor-support.html">Labor Support</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-center">
+        <a href="index.html" class="logo" aria-label="Hard Top Concrete — home">
+          <img src="logo.png" alt="Hard Top Concrete" class="logo-img">
+        </a>
+        <div class="nav-brand" aria-hidden="true">
+          <span class="nav-brand-top">Hard Top</span>
+          <span class="nav-brand-bottom">Concrete</span>
+        </div>
+      </div>
+
+      <div class="nav-right">
+        <a href="https://www.linkedin.com/in/esteban-marin-2b8b97418" class="nav-linkedin" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-orange">Free Estimate</a>
+      </div>
+
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" aria-hidden="true">
+      <a href="services.html">Services</a>
+      <a href="photos.html">Photos</a>
+      <a href="labor-support.html">Labor Support</a>
+      <a href="#contact">Contact</a>
+      <a href="https://www.linkedin.com/in/esteban-marin-2b8b97418" target="_blank" rel="noopener noreferrer" class="mobile-linkedin">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        LinkedIn
+      </a>
+      <a href="#contact" class="btn btn-orange">Get a Free Estimate</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ══ HERO ══════════════════════════════════════════════════ -->
+    <section class="hero" id="home">
+      <img
+        src="hero-construction.jpg"
+        alt="Hard Top Concrete crew installing underground conduit at a data center with a CAT excavator"
+        class="hero-photo"
+      >
+      <div class="hero-photo-overlay" aria-hidden="true"></div>
+      <div class="hero-bg-accent" aria-hidden="true"></div>
+
+      <div class="container hero-body">
+        <div class="hero-content">
+          <div class="hero-badges" aria-hidden="true">
+            <div class="badge-ring">
+              <span class="badge-num">10<span class="badge-plus">+</span></span>
+              <span class="badge-label">Years of<br>Experience</span>
+            </div>
+            <div class="badge-ring">
+              <span class="badge-num">100<span class="badge-plus">+</span></span>
+              <span class="badge-label">Projects<br>Finished</span>
+            </div>
+            <div class="badge-ring badge-ring--white">
+              <span class="badge-num">100<span class="badge-plus">%</span></span>
+              <span class="badge-label">Reliable</span>
+            </div>
+          </div>
+
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            Licensed &amp; Insured · Available Anywhere in the United States
+          </p>
+
+          <h1 class="hero-headline">
+            <span class="hl-row">BUILT</span>
+            <span class="hl-row hl-accent">TOUGH.</span>
+            <span class="hl-row hl-sub">FINISHED RIGHT.</span>
+          </h1>
+
+          <p class="hero-desc">
+            From underground utility corridors and data center build-outs to driveways and foundations — Hard Top Concrete delivers demanding work with no shortcuts, no subcontractors, and no excuses.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-orange btn-lg">Get a Free Estimate</a>
+            <a href="services.html" class="btn btn-ghost btn-lg">See Our Services</a>
+          </div>
+
+          <div class="hero-process" aria-label="How it works">
+            <div class="hp-step">
+              <span class="hp-num">01</span>
+              <span class="hp-label">Get in Touch</span>
+            </div>
+            <div class="hp-divider" aria-hidden="true"></div>
+            <div class="hp-step">
+              <span class="hp-num">02</span>
+              <span class="hp-label">Free Estimate</span>
+            </div>
+            <div class="hp-divider" aria-hidden="true"></div>
+            <div class="hp-step">
+              <span class="hp-num">03</span>
+              <span class="hp-label">Site Prep &amp; Pour</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══ WHAT WE DO (compact overview) ═════════════════════════ -->
+    <section class="services-preview" id="services">
+      <div class="container">
+
+        <div class="sp-header">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span>What We Do</p>
+            <h2 class="sp-title">Built for Demanding Work</h2>
+          </div>
+          <a href="services.html" class="sp-all-link">View All Services <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="sp-grid">
+          <div class="sp-col">
+            <p class="sp-label sp-label--orange">Infrastructure &amp; Utility Work</p>
+            <ul class="sp-list sp-list--orange">
+              <li>Backup Generator Rough-Ins</li>
+              <li>Data Center Concrete Infrastructure</li>
+              <li>Underground Utility Excavation &amp; Conduit</li>
+              <li>Equipment Pads — Generators, BESS, Switchgear, Transformers</li>
+              <li>Duct Bank Encasement</li>
+            </ul>
+          </div>
+          <div class="sp-col">
+            <p class="sp-label sp-label--orange">General Concrete Services</p>
+            <ul class="sp-list sp-list--orange">
+              <li>Residential &amp; Commercial Flatwork</li>
+              <li>Foundations &amp; Slabs</li>
+              <li>Parking Lots, Driveways &amp; Sidewalks</li>
+              <li>Stamped Concrete</li>
+              <li>Concrete Saw Cutting</li>
+              <li>Removal, Repairs &amp; Extensions</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Labor Support teaser -->
+        <div class="ls-teaser">
+          <div class="ls-teaser-left">
+            <p class="sp-label sp-label--red">Labor Support</p>
+            <p class="ls-teaser-desc">Need extra hands on site? We supply experienced concrete crews for one-day pours, setup, prep, and full-scope subcontracting — anywhere in the U.S.</p>
+          </div>
+          <ul class="ls-teaser-list">
+            <li>One-day pours &amp; extra manpower</li>
+            <li>Setup &amp; prep work</li>
+            <li>Placement &amp; finishing</li>
+            <li>Residential &amp; commercial projects</li>
+            <li>Fully insured · Professional crew</li>
+          </ul>
+          <a href="labor-support.html" class="btn btn-outline-dark">View Rates &amp; Info →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══ PHOTO PREVIEW ════════════════════════════════════════════ -->
+    <section class="photo-preview">
+      <div class="container">
+
+        <div class="photo-preview-header">
+          <p class="eyebrow"><span class="eyebrow-line"></span>The Work</p>
+          <h2>Built to Last</h2>
+        </div>
+
+        <div class="slideshow" id="homepage-slideshow">
+          <div class="ss-slides">
+            <div class="ss-slide active"><img src="photo-01.jpg" alt="Underground conduit installation — duct bank framing" loading="lazy"></div>
+            <div class="ss-slide"><img src="photo-02.jpg" alt="Duct bank form work — overhead view of conduit routing" loading="lazy"></div>
+            <div class="ss-slide"><img src="photo-03.jpg" alt="Underground utility corridor alongside data center building" loading="lazy"></div>
+            <div class="ss-slide"><img src="photo-04.jpg" alt="Duct bank installation near transformer pad" loading="lazy"></div>
+            <div class="ss-slide"><img src="photo-05.jpg" alt="Equipment pad prep — rebar grid and conduit stubs" loading="lazy"></div>
+            <div class="ss-slide"><img src="photo-06.jpg" alt="Duct bank conduit bundle set in trench form work" loading="lazy"></div>
+            <div class="ss-slide"><img src="photo-07.jpg" alt="Crew installing conduit in duct bank trench" loading="lazy"></div>
+            <div class="ss-slide"><img src="photo-08.jpg" alt="Concrete pour in progress — crew spreading mix over rebar grid" loading="lazy"></div>
+            <div class="ss-slide"><img src="photo-09.jpg" alt="Crew working around generator pad" loading="lazy"></div>
+            <div class="ss-slide"><img src="photo-10.jpg" alt="Freshly poured concrete driveway leading to a new garage" loading="lazy"></div>
+            <div class="ss-slide"><img src="photo-11.jpg" alt="Stamped concrete walkway with grid pattern" loading="lazy"></div>
+            <div class="ss-slide"><img src="photo-12.jpg" alt="Smooth broom-finished concrete driveway" loading="lazy"></div>
+            <div class="ss-slide"><img src="photo-13.jpg" alt="Crew finishing a freshly poured slab" loading="lazy"></div>
+            <div class="ss-slide"><img src="photo-14.jpg" alt="Wide concrete driveway with control joints" loading="lazy"></div>
+          </div>
+
+          <button class="ss-btn ss-prev" aria-label="Previous photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="ss-btn ss-next" aria-label="Next photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+
+          <div class="ss-bar">
+            <span class="ss-counter"><em class="ss-num">01</em> / 14</span>
+            <a href="photos.html" class="btn btn-orange">View Full Collection →</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══ CONTACT ════════════════════════════════════════════════ -->
+    <section class="contact" id="contact">
+      <div class="container contact-inner">
+
+        <div class="contact-info">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Get In Touch</p>
+          <h2>Let's Talk About<br>Your Project</h2>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contact-form" action="https://formsubmit.co/concretepourestimate@gmail.com" method="POST" novalidate>
+            <input type="hidden" name="_subject" value="New Estimate Request — Hard Top Concrete">
+            <input type="hidden" name="_next" value="https://philliplopez1996-cell.github.io/Coachchucho/hardtop-concrete/thank-you.html">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="cf-name">Name</label>
+                <input type="text" id="cf-name" name="name" placeholder="Your full name" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="cf-phone">Phone</label>
+                <input type="tel" id="cf-phone" name="phone" placeholder="(555) 000-0000" required autocomplete="tel">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Email</label>
+              <input type="email" id="cf-email" name="email" placeholder="your@email.com" autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="cf-service">Service Needed</label>
+              <select id="cf-service" name="service">
+                <option value="" disabled selected>Select a service…</option>
+                <optgroup label="Infrastructure &amp; Utility">
+                  <option>Backup Generator Rough-In</option>
+                  <option>Data Center Concrete Infrastructure</option>
+                  <option>Underground Utility / Conduit Installation</option>
+                  <option>Equipment Pad (Generator, BESS, Switchgear, Transformer)</option>
+                  <option>Duct Bank Encasement</option>
+                </optgroup>
+                <optgroup label="General Concrete">
+                  <option>Flatwork (Residential or Commercial)</option>
+                  <option>Foundation</option>
+                  <option>Parking Lot, Driveway or Sidewalk</option>
+                  <option>Stamped Concrete</option>
+                  <option>Concrete Saw Cutting</option>
+                  <option>Removal, Repair or Extension</option>
+                </optgroup>
+                <option>Not Sure Yet</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cf-message">Tell Us About the Project</label>
+              <textarea id="cf-message" name="message" rows="4" placeholder="Size, timeline, any details that help us prepare…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-orange btn-lg btn-full">Send My Request</button>
+            <p class="form-note">We respond within one business day.</p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══ FOOTER ════════════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container footer-grid footer-grid--home">
+
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="Hard Top Concrete — back to top">
+          <img src="logo.png" alt="Hard Top Concrete" class="logo-img">
+        </a>
+        <p class="footer-tagline">Built Tough. Finished Right.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="services.html">Services</a>
+        <a href="about.html">About Us</a>
+        <a href="process.html">How It Works</a>
+        <a href="#contact">Get a Quote</a>
+      </div>
+      <div class="footer-col">
+        <h4>Labor Support</h4>
+        <span>One-day pours</span>
+        <span>Extra manpower</span>
+        <span>Setup &amp; prep work</span>
+        <span>Placement &amp; finishing</span>
+        <span>Res. &amp; commercial projects</span>
+        <a href="labor-support.html">View Rates &amp; Info →</a>
+      </div>
+
+
+      <div class="footer-col">
+        <h4>Infrastructure</h4>
+        <span>Generator Rough-Ins</span>
+        <span>Data Center Concrete</span>
+        <span>Underground Utility &amp; Conduit</span>
+        <span>Equipment Pads</span>
+        <span>Duct Bank Encasement</span>
+      </div>
+
+      <div class="footer-col">
+        <h4>General Concrete</h4>
+        <span>Flatwork &amp; Foundations</span>
+        <span>Parking, Driveways &amp; Sidewalks</span>
+        <span>Stamped Concrete</span>
+        <span>Saw Cutting</span>
+        <span>Repair &amp; Extensions</span>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+<a href="mailto:concretepourestimate@gmail.com">concretepourestimate@gmail.com</a>
+        <span>Atlanta, Georgia</span>
+        <span>Mon – Sat, 7 AM – 6 PM</span>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="footer-year">2025</span> Hard Top Concrete. All rights reserved.</p>
+        <p>Licensed &amp; Insured · Nationwide</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
